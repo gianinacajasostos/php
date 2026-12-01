@@ -1,0 +1,11 @@
+HAPPY POP DOLCE - sitio web + panel de administración (PHP + MySQL)
+
+1) Copia esta carpeta "happypop" dentro de C:\xampp\htdocs\
+2) En XAMPP enciende Apache y MySQL.
+3) Abre http://localhost:8080/phpmyadmin -> pestaña Importar -> elige database.sql -> Continuar.
+4) Sitio para clientes:     http://localhost:8080/happypop/
+5) Panel de administración: http://localhost:8080/happypop/admin/
+   Usuario: admin   Contraseña: admin123   (cámbiala en Usuarios después de ingresar)
+
+Si tu Apache usa el puerto 80, quita ":8080" de las direcciones.
+Si tu MySQL no usa el puerto 3306 o tiene clave, edita includes/db.php.
